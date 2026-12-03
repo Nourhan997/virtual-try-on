@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-paper: #f4efe7;
+  --color-ink: #1a1714;
+  --color-muted: #7d746b;
+  --color-card: #fffdf9;
+  --color-line: #d9cfc2;
+  --color-clay: #a84a30;
+  --color-clay-soft: #f1e0d6;
+  --font-sans: "IBM Plex Sans Arabic", system-ui, sans-serif;
+}
+
+body {
+  color: var(--color-ink);
+  background-color: var(--color-paper);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Arabic reads at 17–18 px and never letter-spaced. */
+:lang(ar) {
+  font-size: 17px;
+  letter-spacing: 0;
+}

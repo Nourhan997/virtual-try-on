@@ -1,0 +1,19 @@
+node_modules
+.next
+.env.local
+.env*.local
+eval/examples/
+eval/results/
+showcase-src/
+odoo/enterprise/
+odoo/data/
+
+# personal repo: company Odoo module lives in its own repo
+odoo/addons/
+*.tsbuildinfo
+.DS_Store
+# private: project notes and company Odoo work
+CLAUDE.md
+odoo/
+docs/ODOO-NOTES.md
+docs/LATER.md

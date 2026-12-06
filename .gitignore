@@ -8,11 +8,10 @@ showcase-src/
 odoo/enterprise/
 odoo/data/
 
-# personal repo: company Odoo module lives in its own repo
 odoo/addons/
 *.tsbuildinfo
 .DS_Store
-# private: project notes and company Odoo work
+# private (kept local)
 CLAUDE.md
 odoo/
 docs/ODOO-NOTES.md

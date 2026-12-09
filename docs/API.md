@@ -1,6 +1,6 @@
 # Fitting Room service API
 
-Base URL: the deployment (locally `http://localhost:3000`). Every connector (the demo page, the Odoo module) calls this and nothing else.
+Base URL: the deployment (locally `http://localhost:3000`). Every connector (the demo page, a store plugin) calls this and nothing else.
 
 ## `GET /api/v1/health`
 
